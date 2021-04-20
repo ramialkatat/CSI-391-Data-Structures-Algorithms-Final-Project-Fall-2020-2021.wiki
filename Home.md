@@ -12,4 +12,4 @@ After the user chooses among the options present, the result will be the display
 
 **Major Implementation Issue:** The most difficult part of the program is when writing the algorithm to construct an expression tree from the typical infix expression syntax given above.
 
-Solution: For simplicity, I decided to implement a function that changes the expression from infix to one that is known as postfix notation (also known as Reverse Polish Notation(RPN)); by that, it is not necessary now to wirte an algorithm that constructs a BST from the infix notation.
+**Solution:** For simplicity, I decided to implement a function that changes the expression from infix to one that is known as postfix notation (also known as Reverse Polish Notation(RPN)); by that, it is not necessary now to wirte an algorithm that constructs a BST from the infix notation.
